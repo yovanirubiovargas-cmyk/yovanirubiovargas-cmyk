@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola! Soy Yovani Rubio 👋</h1>
+<h1 align="center">¡Hola! 👋</h1>
 
 <p align="center">
   <b>Estudiante de Ingeniería en Sistemas Computacionales | Desarrollador Backend, Móvil & Cloud</b>
