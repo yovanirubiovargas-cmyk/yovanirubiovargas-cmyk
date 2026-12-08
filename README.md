@@ -12,7 +12,7 @@
 - 🚀 Desarrollo proyectos enfocados en **automatización en la nube (Azure), desarrollo web y soluciones SaaS**
 - 💻 Mis áreas de interés son **Desarrollo Backend, Desarrollo Móvil, Redes e Inteligencia Artificial**
 - 🌍 Idiomas: **Español** (Nativo) | **Inglés** (A2)
-- 💬 Contáctame por correo en **[yovanirubiovargas@gmail.com](mailto:yovanirubiovargas@gmail.com)** o búscame en LinkedIn como **Yovani Vargas**
+- 💬 Contáctame por correo: **[escríbeme](mailto:yovanirubiovargas@gmail.com)**.
 
 <p align="center">
   <kbd>
